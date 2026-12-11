@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+joblib
+streamlit
+matplotlib
+scapy   # opcional: solo para leer .pcap reales
